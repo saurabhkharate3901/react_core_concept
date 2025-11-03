@@ -1,0 +1,20 @@
+import React, { PureComponent } from 'react'
+
+class ComponentDidMount extends PureComponent {
+    constructor(props) {
+        super(props);
+        this.state = {favoritefood: "rice"};
+      }
+      componentDidMount() {
+        setTimeout(() => {
+          this.setState({favoritefood: "pizza"})
+        }, 1000)
+      }
+      render() {
+        return (
+          <h1>My Favorite Food is {this.state.favoritefood}</h1>
+        );
+      }
+}
+
+export default ComponentDidMount
